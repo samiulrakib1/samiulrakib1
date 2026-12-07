@@ -44,7 +44,7 @@ Before writing any code, I focus on understanding the problem, structuring the l
 | [**SafarSathi – App**](https://github.com/A-Fera/Software_Lab_Safar-Sathi) | Mobile version of SafarSathi for planning and managing trips anywhere | Mobile App |
 | [**Autonomous Indoor Medicine Delivery Robot**](https://github.com/samiulrakib1/Autonomous_Indoor_Medicine_Delivery_Robot) | Autonomous indoor robot project designed for medicine delivery | Robotics, Autonomous Systems |
 | [**Congestion-Aware Smart Traffic Signal**](https://github.com/samiulrakib1/congestion-aware-smart-traffic-signal) | Smart traffic signal system designed to respond to road congestion | Smart Traffic Management |
-| **Arduino Robotics Project** | Robot built on Arduino that uses sensors and control logic to respond to its surroundings | Arduino, C++ |
+| [**Arduino Robotics Project – Autonomous Indoor Medicine Delivery Robot**](https://github.com/samiulrakib1/Autonomous_Indoor_Medicine_Delivery_Robot) | Autonomous indoor medicine delivery robot project | Arduino, C++ |
 | [**Volunteer Management System**](https://github.com/A-Fera/java-project) | Manages volunteer registration, event scheduling and activity tracking | Java |
 | [**Financial Management System**](https://github.com/A-Fera/Financial-Management-System-SQL) | Tracks income, expenses and budgets with financial reports, built on ER modelling and normalized tables | MySQL, ER Diagram |
 | [**Portfolio Website**](https://github.com/samiulrakib1/portfolio) | Personal portfolio website | HTML, CSS |
